@@ -1,0 +1,67 @@
+{
+  "title": "입구컷 당한 빠른년생, 의리가 먼저냐 놀이가 먼저냐?",
+  "bgm_keyword": "energetic party",
+  "character_description": "young korean man in streetwear, anime style",
+  "scenes": [
+    {
+      "text": "야, 2026년인데 빠른년생 여전히 입구 컷 당한다고?",
+      "image_prompt": "Korean guy looking shocked, face extreme close-up, intense eye contact, dramatic lighting, anime style, 4k quality",
+      "shot_type": "character",
+      "sfx_tag": "shock"
+    },
+    {
+      "text": "미쳤네, 우리가 여기서 나누어져야 한다고?",
+      "image_prompt": "Korean guy with confused expression, medium shot, dramatic lighting, streetwear, cinematic shot",
+      "shot_type": "character",
+      "sfx_tag": "null"
+    },
+    {
+      "text": "근데 여기서 문제는 이거야.",
+      "image_prompt": "Korean guy looking thoughtful, close-up, focused expression, cinematic shot, 4k quality",
+      "shot_type": "character",
+      "sfx_tag": "null"
+    },
+    {
+      "text": "친구 의리로 돌아가서 다 같이 마신다?",
+      "image_prompt": "Group of friends sitting in living room, cozy atmosphere, cinematic shot, no humans, object focus",
+      "shot_type": "scenery",
+      "sfx_tag": "null"
+    },
+    {
+      "text": "아님 그냥 술집으로 직행한다?",
+      "image_prompt": "Entrance of a lively bar, neon lights, wide shot, no humans, environmental",
+      "shot_type": "scenery",
+      "sfx_tag": "null"
+    },
+    {
+      "text": "근데 진짜 레전드인 건 이거야:",
+      "image_prompt": "Korean guy looking mischievous, close-up, teasing expression, cinematic shot, 4k quality",
+      "shot_type": "character",
+      "sfx_tag": "null"
+    },
+    {
+      "text": "쌰갈!!! 이럴 줄은 몰랐지?",
+      "image_prompt": "Korean guy shouting, animated expression, medium shot, cinematic lighting, anime style",
+      "shot_type": "character",
+      "sfx_tag": "fail"
+    },
+    {
+      "text": "결국은 다 같이 집에서 마시기로 결정?",
+      "image_prompt": "Living room with party decorations, empty cups and snacks, wide shot, no humans, environmental",
+      "shot_type": "scenery",
+      "sfx_tag": "null"
+    },
+    {
+      "text": "아니면 술집에서 더 재밌게?",
+      "image_prompt": "Crowded bar interior, lively atmosphere, neon signs, no humans, wide shot, 4k quality",
+      "shot_type": "scenery",
+      "sfx_tag": "null"
+    },
+    {
+      "text": "너는 어쩔 거야? 빠른년생 친구 @태그해봐!",
+      "image_prompt": "Korean guy with a sly smile, medium close-up, engaging eye contact, cinematic lighting, anime style",
+      "shot_type": "character",
+      "sfx_tag": "success"
+    }
+  ]
+}
